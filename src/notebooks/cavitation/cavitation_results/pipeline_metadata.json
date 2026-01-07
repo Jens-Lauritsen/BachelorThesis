@@ -1,0 +1,27 @@
+{
+  "input_csv": "TestRUL-000007_251028-080741.csv",
+  "window_samples": 1000,
+  "step_samples": 500,
+  "dt": 0.0001,
+  "feature_columns": [
+    "rms",
+    "ptp",
+    "kurtosis",
+    "skew",
+    "fft_energy",
+    "fft_peak_freq",
+    "fft_mean_freq",
+    "neg_spike_count",
+    "neg_spike_amp",
+    "neg_tail_depth",
+    "sudden_jump",
+    "max_abs_centered"
+  ],
+  "labeling_quantiles": {
+    "kurtosis_q": 0.85,
+    "ptp_q": 0.995,
+    "rms_q": 0.995,
+    "neg_amp_q": 0.1,
+    "neg_count_q": 0.75
+  }
+}
